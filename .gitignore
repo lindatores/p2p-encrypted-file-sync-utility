@@ -1,0 +1,18 @@
+/target
+**/*.rs.bk
+**/*.swp
+**/*.swo
+
+# IDE specific files
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+thumbs.db
+
+# Cargo specific
+Cargo.lock
+
+# Configuration files (if auto-generated during runtime)
+config.json
